@@ -1,0 +1,111 @@
+body {
+    background: linear-gradient(135deg, #71B280 0%, #134E5E 100%);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* .logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-img {
+    max-width: 120px; taille du logo
+    height: auto;
+} */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #eaf8fb;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #c8e6c9;
+    /* Vert pâle */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #27ae60;
+}
+
+h1,
+h2,
+h3 {
+    color: #27ae60;
+    /* Vert doux */
+}
+
+.form-section {
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #ffffff;
+    /* Fond blanc dans les sections */
+    border-radius: 10px;
+    border: 1px solid #c8e6c9;
+}
+
+label {
+    color: #333;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 9px;
+    background: #ffffff;
+    color: #333;
+    border: 1px solid #b2dfdb;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #27ae60;
+    outline: none;
+    box-shadow: 0 0 6px rgba(46, 204, 113, 0.3);
+    background: #f9fff9;
+}
+
+.radio-option input[type="radio"],
+.house-type input[type="checkbox"] {
+    accent-color: #27ae60;
+}
+
+button {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto 0;
+    transition: all 0.3s;
+    font-weight: 600;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(46, 204, 113, 0.3);
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+
+
+
+
+}

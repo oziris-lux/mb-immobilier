@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+
+/* body {
+  background-color: rgb(15, 226, 103);
+} */
+
+.contener img {
+  width: 15%;
+}
+
+.contener {
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  justify-content: space-between;
+}
+
+.navbar {
+  position: sticky;
+  z-index: 1000;
+  display: flex;
+  top: 15px;
+  left: 15px;
+  /* width: 100%; */
+  background-color: white;
+  opacity: 0.7;
+  box-shadow: 0 2px 10px rgba(197, 4, 4, 0.3);
+  width: calc(100% - 40px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+
+}
+
+.contener ul {
+  list-style: none;
+  position: absolute;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  margin-left: 30%;
+}
+
+.contener ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 20px;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.contener ul li a:hover {
+  color: #08914c;
+  background-color: rgba(0, 123, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Effet de soulignement animé */
+.contener ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #08914c;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.contener ul li a:hover::after {
+  width: 100%;
+}
+
+.contener button {
+  position: absolute;
+  top: 50%;
+  right: 50px;
+  transform: translateY(-50%);
+  padding: 8px 16px;
+  background-color: #04d65c;
+  color: white;
+  cursor: pointer;
+  border: 2px solid #052b64;
+  background: transparent;
+  color: #0acf6c;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.contener button:hover {
+  background: #05cf7b;
+  color: white;
+  transform: translateY(-50%) scale(1.05);
+}
+
+/* Effet d'appui discret */
+.contener button:active {
+  transform: translateY(-50%) scale(0.95);
+}
+/* Menu dropdown */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 200px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  z-index: 1001;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li {
+  width: 100%;
+}
+
+.dropdown-menu li a {
+  padding: 12px 20px;
+  font-size: 16px;
+  color: #333;
+  display: block;
+  border-radius: 8px;
+  margin: 5px;
+  transition: all 0.3s ease;
+  gap: 0;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f8f9fa;
+  color: #08914c;
+  transform: translateX(5px);
+}
+
+.dropdown-menu li a::after {
+  display: none;
+}
+/* Flèche dropdown */
+.dropdown-arrow {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+#menu {
+  margin-top: -130px;
+  padding-top: 90px;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)),
+    url('fond.jpeg');
+  background-size: contain;
+  background-position: center;
+  background-attachment: fixed;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  z-index: -1;
+
+}
+
+.copyright {
+  background-color: black;
+  opacity: 0.7;
+  justify-content: space-between;
+  display: flex;
+}
+
+.copyright p {
+  margin-left: 80px;
+  font-weight: bold;
+  color: white;
+}
+
+
+.copyright p a {
+  text-decoration: underline;
+  margin-right: 600px;
+  color: #08914c;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contener ul {
+    margin-left: 10%;
+    gap: 30px;
+  }
+}
+  .dropdown-menu {
+    min-width: 180px;
+  }

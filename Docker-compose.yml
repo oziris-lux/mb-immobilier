@@ -1,0 +1,42 @@
+services:
+  web:
+    image: mb_immobilier
+    container_name: mb_immobilier_container
+    ports:
+      - "80:80"            
+    depends_on:
+      - db
+    environment:
+      MYSQL_HOST: db
+      MYSQL_USER: root
+      MYSQL_PASSWORD: secret
+      MYSQL_DATABASE: mb_immobilier
+    volumes:
+      - .:/var/www/html
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    container_name: ma_db
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: mb_immobilier   
+    volumes:
+      - db_data_mb:/var/lib/mysql    
+    restart: unless-stopped
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: mon_phpmyadmin
+    depends_on:
+      - db
+    ports:
+      - "81:80"            # Port 81 pour phpMyAdmin
+    environment:
+      PMA_HOST: db
+      PMA_USER: root
+      PMA_PASSWORD: secret
+    restart: unless-stopped
+
+volumes:
+  db_data_mb:               # Volume isolé pour ce projet
